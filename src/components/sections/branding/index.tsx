@@ -27,7 +27,7 @@ const downloadSVG = () => {
   }
 }
 
-const BrandingDownloadWidget: FC = () => {
+const LogoDownloadWidget: FC = () => {
   const [theme, setTheme] = useState('light')
   const [svgOption, setSvgOption] = useState('wordmark')
 
@@ -182,4 +182,4 @@ const BrandingDownloadWidget: FC = () => {
   )
 }
 
-export default BrandingDownloadWidget
+export default LogoDownloadWidget
